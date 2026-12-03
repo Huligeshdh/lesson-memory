@@ -4,6 +4,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
         python-version: ["3.9", "3.11", "3.12"]
     steps:
@@ -11,7 +12,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - run: pip install -e .
-      - run: python -m pytest tests -q
-      - run: lesson check tasks/debug_01
-      - run: lesson reproduce
+      - name: Upgrade pip
+        run: python -m pip install --upgrade pip
+      - name: Install
+        run: pip install -e .
+      - name: Unit tests
+        run: python -m pytest tests -q
+      - name: Task check
+        run: lesson check tasks/debug_01
+      - name: Reproduce paper numbers
+        run: lesson reproduce
