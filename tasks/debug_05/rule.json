@@ -1,0 +1,3 @@
+{
+  "rule": "An accumulator or best-value variable seeded with a fixed default fails on inputs outside that default's range; seed it from the data itself."
+}

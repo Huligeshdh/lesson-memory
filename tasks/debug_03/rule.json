@@ -1,0 +1,3 @@
+{
+  "rule": "An unguarded lookup raises on a missing key; return a default or handle the error explicitly."
+}

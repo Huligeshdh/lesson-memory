@@ -1,0 +1,1 @@
+{"rule": "Values arriving from forms, files or JSON may be strings or numbers; convert explicitly before concatenating or comparing, and convert at the boundary rather than deep inside a helper."}

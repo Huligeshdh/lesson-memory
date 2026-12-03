@@ -1,0 +1,3 @@
+{
+  "rule": "Values arriving from forms or JSON may be strings; convert explicitly before comparing or computing."
+}

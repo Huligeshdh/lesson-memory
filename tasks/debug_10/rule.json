@@ -1,0 +1,3 @@
+{
+  "rule": "When a loop must cover every element, check whether the range end or the loop condition excludes the last item (len(x) vs len(x)-1, or < vs <=)."
+}

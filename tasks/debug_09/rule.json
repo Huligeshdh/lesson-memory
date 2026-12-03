@@ -1,0 +1,3 @@
+{
+  "rule": "Converting to int() in an intermediate step truncates; keep full precision until the final formatting step."
+}

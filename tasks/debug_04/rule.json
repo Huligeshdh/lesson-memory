@@ -1,0 +1,3 @@
+{
+  "rule": "Splitting without a maximum count loses data when the value itself contains the delimiter; use split(delim, 1)."
+}

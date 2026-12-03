@@ -1,0 +1,3 @@
+{
+  "rule": "State shared between calls or between iterations causes stale or corrupted data: never use a mutable default argument, and never modify a collection while iterating over it."
+}

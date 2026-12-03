@@ -1,0 +1,3 @@
+{
+  "rule": "A filter that silently drops values such as zeros, negatives or None corrupts the aggregate; check whether every value should be counted."
+}
